@@ -1,0 +1,1 @@
+/Users/stevenkarl/Documents/github/TheRustProgrammingLanguage/Projects/hello_cargo/target/debug/hello_cargo: /Users/stevenkarl/Documents/github/TheRustProgrammingLanguage/Projects/hello_cargo/src/main.rs
